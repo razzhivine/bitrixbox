@@ -6,7 +6,7 @@ services:
   # Одноразово скачивает выбранную редакцию Битрикса в том www (если там ещё пусто).
   # DISTRIB_URL=none — ничего не скачивать (сайт переносится командой bx import)
   bitrix-setup:
-    image: alpine:3.24
+    image: alpine:3.25
     environment:
       DISTRIB_URL: ${DISTRIB_URL}
     volumes:
